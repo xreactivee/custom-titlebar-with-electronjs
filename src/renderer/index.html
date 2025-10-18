@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Title Bar by xReactive</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <p id="title">Custom Title Bar by xReactive</p>
+    <div class="nav-buttons">
+        <button id="minimize" onclick="window.electronAPI.windowControl('minimize')"></button>
+        <button id="maximize" onclick="window.electronAPI.windowControl('maximize')"></button>
+        <button id="close" onclick="window.electronAPI.windowControl('close')"></button>
+    </div>
+  </nav>
+</body>
+</html>
